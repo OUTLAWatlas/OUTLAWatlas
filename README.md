@@ -20,7 +20,7 @@ Engineering Student @ VIT • Backend & DevOps
 
 ## 🌐 Socials
 <a href="https://instagram.com/krshna.sys"><img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white"></a>
-<a href="https://linkedin.com/in/krishnapatil-241"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"></a>
+<a href="(https://www.linkedin.com/in/krishna-patil-121394337/)"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white"></a>
 <a href="mailto:krishna.patil241@vit.edu"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white"></a>
 
 ---
@@ -49,7 +49,6 @@ Engineering Student @ VIT • Backend & DevOps
 ---
 
 # 📌 Pinned Projects (High-Impact)
-> 🚀 Curated to position you as DevOps-ready.
 
 ### 🛰️ **DRRMS – Disaster Relief Resource Allocation System**
 Multi-semester flagship software. Dual-portal (survivors & rescuers). Intelligent scoring engine for critical resource dispatch.  
